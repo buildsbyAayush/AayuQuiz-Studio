@@ -6,6 +6,8 @@ College and School Quiz Event Management, Hosting &amp; Stage Display Software
 
 Bilingual (English and नेपाली) · Seven round formats · Works offline
 
+CURRENTLY FREE TO USE THROUGH THE LINK https://aayuquiz.vercel.app/ (though the codebase is private)
+
 ---
 
 ## Overview
