@@ -1,12 +1,28 @@
+<div align="center">
 # AayuQuiz-Studio
 College and School Quiz Event Management, Hosting &amp; Stage Display Software
+
+<img src="qwithtextlogodark.svg" alt="Alt text description" width="600" />
 
 
 **Live quiz event management, hosting and stage display for schools and colleges.**
 
 Bilingual (English and नेपाली) · Seven round formats · Works offline
 
-CURRENTLY FREE TO USE THROUGH THE LINK https://aayuquiz.eu.cc/ (though the codebase is private)
+
+
+### 🚀 Live App — Currently Free to Use!
+
+Experience **AayuQuiz** right now in your browser—no setup required.
+
+<a href="https://aayuquiz.eu.cc/">
+  <img src="https://img.shields.io/badge/TRY_NOW-aayuquiz.eu.cc-2ea44f?style=for-the-badge&logo=rocket&logoColor=white" alt="Try AayuQuiz Now" height="44" />
+</a>
+
+> **Note:** The source code for this project is currently private, but the live platform is open and completely free to use via the link above.
+
+</div>
+</div>
 
 ---
 
